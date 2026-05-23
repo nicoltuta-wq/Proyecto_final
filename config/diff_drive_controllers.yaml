@@ -1,0 +1,31 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    use_sim_time: true
+    enable_odom_tf: true    # <-- 2. Obliga a publicar la conexión odom -> base_lin
+
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+
+    diff_drive_controller:
+      type: diff_drive_controller/DiffDriveController
+
+diff_drive_controller:
+  ros__parameters:
+    publish_rate: 50.0
+    use_sim_time: true
+
+    left_wheel_names: ["drivewhl_l_joint"]
+    right_wheel_names: ["drivewhl_r_joint"]
+
+    wheel_separation: 0.4
+    wheel_radius: 0.10
+
+    use_stamped_vel: false
+
+    base_frame_id: base_link
+    odom_frame_id: odom
+
+    enable_odom_tf: true
+    cmd_vel_timeout: 0.5
+    cmd_vel_topic: /cmd_vel

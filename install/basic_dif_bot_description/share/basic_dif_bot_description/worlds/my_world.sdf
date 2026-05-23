@@ -1,0 +1,151 @@
+<?xml version="1.0"?>
+<sdf version="1.7">
+
+<world name="mini_maze">
+
+  <!-- Luz básica -->
+  <light type="directional" name="sun">
+    <cast_shadows>true</cast_shadows>
+    <pose>0 0 10 0 0 0</pose>
+    <diffuse>0.8 0.8 0.8 1</diffuse>
+    <specular>0.2 0.2 0.2 1</specular>
+    <direction>-0.5 0.1 -0.9</direction>
+  </light>
+
+  <!-- Piso -->
+  <model name="ground">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>10 10</size>
+          </plane>
+        </geometry>
+      </collision>
+
+      <visual name="visual">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>10 10</size>
+          </plane>
+        </geometry>
+
+        <material>
+          <ambient>0.8 0.8 0.8 1</ambient>
+          <diffuse>0.8 0.8 0.8 1</diffuse>
+        </material>
+      </visual>
+    </link>
+  </model>
+
+  <!-- Paredes exteriores -->
+
+  <model name="wall_1">
+    <static>true</static>
+    <pose>0 2 0.5 0 0 0</pose>
+    <link name="link">
+      <collision name="c">
+        <geometry>
+          <box><size>4 0.1 1</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>4 0.1 1</size></box>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+
+  <model name="wall_2">
+    <static>true</static>
+    <pose>0 -2 0.5 0 0 0</pose>
+    <link name="link">
+      <collision name="c">
+        <geometry>
+          <box><size>4 0.1 1</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>4 0.1 1</size></box>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+
+  <model name="wall_3">
+    <static>true</static>
+    <pose>2 0 0.5 0 0 0</pose>
+    <link name="link">
+      <collision name="c">
+        <geometry>
+          <box><size>0.1 4 1</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.1 4 1</size></box>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+
+  <model name="wall_4">
+    <static>true</static>
+    <pose>-2 0 0.5 0 0 0</pose>
+    <link name="link">
+      <collision name="c">
+        <geometry>
+          <box><size>0.1 4 1</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>0.1 4 1</size></box>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+
+  <!-- Mini laberinto -->
+
+  <model name="inner_1">
+    <static>true</static>
+    <pose>0 0.5 0.5 0 0 0</pose>
+    <link name="link">
+      <collision name="c">
+        <geometry>
+          <box><size>1.5 0.1 1</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>1.5 0.1 1</size></box>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+
+  <model name="inner_2">
+    <static>true</static>
+    <pose>0.5 -0.5 0.5 0 0 1.57</pose>
+    <link name="link">
+      <collision name="c">
+        <geometry>
+          <box><size>1.5 0.1 1</size></box>
+        </geometry>
+      </collision>
+      <visual name="v">
+        <geometry>
+          <box><size>1.5 0.1 1</size></box>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+
+</world>
+</sdf>

@@ -1,0 +1,67 @@
+### slam_toolbox_params.yaml — optimizado para basic_dif_bot ###
+
+slam_toolbox:
+  ros__parameters:
+    use_sim_time: true
+    transform_timeout:       0.5    # segundos de espera para TF lookup (default 0.2 es muy poco)
+    tf_buffer_duration:      30.0
+    use_multithread_mode:    false  # en Iron, true puede causar race conditions
+    # ── Modo de operación ─────────────────────────────────────────────────
+    solver_plugin:       solver_plugins::CeresSolver
+    ceres_linear_solver: SPARSE_NORMAL_CHOLESKY
+    ceres_preconditioner: SCHUR_JACOBI
+    ceres_trust_strategy: LEVENBERG_MARQUARDT
+    ceres_dogleg_type:   TRADITIONAL_DOGLEG
+    ceres_loss_function: None
+
+    # ── Frames ────────────────────────────────────────────────────────────
+    odom_frame:      odom
+    map_frame:       map
+    base_frame:      base_link
+    scan_topic:      /scan         # mismo topic del bridge en sim_gz_pure.launch.py
+    use_map_saver:   true
+
+    # ── Modo asíncrono (recomendado para robots rápidos) ──────────────────
+    mode: mapping
+
+    # ── Parámetros de scan matching ───────────────────────────────────────
+    # Umbral de distancia para añadir nuevo nodo al grafo
+    minimum_travel_distance: 0.15   # m — reducir si el robot va rápido (default 0.5)
+    minimum_travel_heading:  0.1    # rad (~6°) — más nodos al girar
+    minimum_time_interval:   0.25   # s — mínimo entre actualizaciones del mapa
+
+    # Resolución del mapa resultante
+    resolution: 0.05              # m/celda → mapa de 5 cm/pixel (buena resolución)
+
+    # ── Parámetros del scan matcher (correlación) ─────────────────────────
+    use_scan_matching:          true
+    use_scan_barycenter:        true
+    maximum_laser_range:        12.0   # m — tu lidar llega a 20 m, usar 12 es más seguro
+    minimum_laser_range:        0.1    # m — igual que en gz_sensors.xacro
+    scan_buffer_size:           10     # scans a retener en memoria
+    scan_buffer_maximum_scan_distance: 10.0
+
+    # Matching fino (ICP-like)
+    link_match_minimum_response_fine:  0.35  # bajar a 0.2 si el entorno tiene pocos rasgos
+    distance_variance_penalty:         0.5
+    angle_variance_penalty:            1.0
+
+    # ── Loop closure ──────────────────────────────────────────────────────
+    loop_search_distance:          3.0    # m — radio de búsqueda de cierre de loop
+    do_loop_closing:               true
+    loop_match_minimum_chain_size: 10
+    loop_match_maximum_variance_coarse: 3.0
+    loop_match_minimum_response_coarse: 0.35
+    loop_match_minimum_response_fine:   0.45
+
+    # ── TF ────────────────────────────────────────────────────────────────
+    # slam_toolbox publica map → odom
+    # robot_state_publisher ya publica odom → base_link → sensores
+    transform_publish_period:    0.02   # s = 50 Hz
+    map_update_interval:         1.0    # s — actualizar visualización del mapa cada 1 s
+    tf_buffer_duration:          30.0
+    stack_size_to_use:           40000000  # 40 MB para entornos medianos
+
+    # ── Guardar mapa ──────────────────────────────────────────────────────
+    # El mapa se guarda con el servicio, no automáticamente
+    debug_logging: false

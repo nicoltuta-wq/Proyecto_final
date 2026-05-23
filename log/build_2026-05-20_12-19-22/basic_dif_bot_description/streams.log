@@ -1,0 +1,48 @@
+[0.042s] Invoking command in '/home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description -- -j4 -l4
+[0.166s] Invoked command in '/home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description -- -j4 -l4
+[0.196s] Invoking command in '/home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description
+[0.215s] -- Install configuration: ""
+[0.216s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch
+[0.217s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_gz.launch.py
+[0.217s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_slam.launch.py
+[0.218s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_gz_pure.launch.py
+[0.218s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/slam.launch.py
+[0.220s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/view_rviz.launch.py
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/ekf.launch.py
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_gz_control.launch.py
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/view_robot.rviz
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/bridges.yaml
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/amcl.yaml
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/ekf.yaml
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/diff_drive_controllers.yaml
+[0.221s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/waypoints.yaml
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/diff_drive.yaml
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/slam_toolbox_params.yaml
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/nav2_params.yaml
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/worlds
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/worlds/my_world.sdf
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/gz_sensors.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/gz_control.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/robot_gz.urdf.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/gz_physics.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/sensors.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/ros2_control.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/robot.urdf.xacro
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/ament_index/resource_index/package_run_dependencies/basic_dif_bot_description
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/ament_index/resource_index/parent_prefix_path/basic_dif_bot_description
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/ament_prefix_path.sh
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/ament_prefix_path.dsv
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/path.sh
+[0.222s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/path.dsv
+[0.223s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.bash
+[0.223s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.sh
+[0.223s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.zsh
+[0.223s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.dsv
+[0.226s] -- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/package.dsv
+[0.228s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/ament_index/resource_index/packages/basic_dif_bot_description
+[0.229s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/cmake/basic_dif_bot_descriptionConfig.cmake
+[0.232s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/cmake/basic_dif_bot_descriptionConfig-version.cmake
+[0.234s] -- Up-to-date: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/package.xml
+[0.235s] Invoked command in '/home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description

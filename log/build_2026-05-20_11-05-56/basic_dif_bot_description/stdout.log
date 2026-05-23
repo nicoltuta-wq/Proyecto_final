@@ -1,0 +1,71 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/build/basic_dif_bot_description
+-- Install configuration: ""
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_gz.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_slam.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_gz_pure.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/slam.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/view_rviz.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/ekf.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/launch/sim_gz_control.launch.py
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/view_robot.rviz
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/bridges.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/amcl.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/ekf.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/diff_drive_controllers.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/waypoints.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/diff_drive.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/slam_toolbox_params.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/config/nav2_params.yaml
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/worlds
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/worlds/my_world.sdf
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/gz_sensors.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/gz_control.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/robot_gz.urdf.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/gz_physics.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/sensors.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/ros2_control.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/urdf/robot.urdf.xacro
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/ament_index/resource_index/package_run_dependencies/basic_dif_bot_description
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/ament_index/resource_index/parent_prefix_path/basic_dif_bot_description
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/ament_prefix_path.sh
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/ament_prefix_path.dsv
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/path.sh
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/environment/path.dsv
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.bash
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.sh
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.zsh
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/local_setup.dsv
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/package.dsv
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/ament_index/resource_index/packages/basic_dif_bot_description
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/cmake/basic_dif_bot_descriptionConfig.cmake
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/cmake/basic_dif_bot_descriptionConfig-version.cmake
+-- Installing: /home/julianarobotica/ros2_ws/src/basic_dif_bot_description/install/basic_dif_bot_description/share/basic_dif_bot_description/package.xml

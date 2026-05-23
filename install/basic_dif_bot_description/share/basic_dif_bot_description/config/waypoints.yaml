@@ -1,0 +1,13 @@
+waypoints:
+  - x: 1.0
+    y: 0.0
+    theta: 0.0      # Mirando hacia la derecha (0 radianes)
+  - x: 1.5
+    y: 0.5
+    theta: 1.57     # Gira hacia arriba (~90 grados)
+  - x: 0.0
+    y: 0.5
+    theta: 3.14     # Gira hacia la izquierda (~180 grados)
+  - x: 0.0
+    y: 0.0
+    theta: 0.0      # Vuelve a la orientacion original
